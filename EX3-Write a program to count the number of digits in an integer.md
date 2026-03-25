@@ -15,8 +15,8 @@ To write a C program to implement Tower of Hanoi
 ```
 /*
 Program to to count the number of digits in an integer
-Developed by: KISHORE B 
-RegisterNumber: 212222110020
+Developed by: SABARI S
+RegisterNumber: 212222240085
 import java.util.Scanner;
 
 public class CountDigits {
