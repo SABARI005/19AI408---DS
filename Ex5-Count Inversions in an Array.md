@@ -14,8 +14,8 @@ To write a Java program  to Count the number of inversions in an array where inv
 ```
 /*
 Program toto Count the number of inversions in an array where inversion is defined as: arr[i] > arr[j] and i < j
-Developed by: KISHORE B
-RegisterNumber: 212222110020
+Developed by: SABARI S
+RegisterNumber: 212222240085
 import java.util.Scanner;
 
 public class CountInversions {
